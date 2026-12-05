@@ -1,24 +1,3 @@
-NO DEAL base ($76m/yr of contracts, x10/6 from year 3 when 10 MHz deals start, no other growth; $1.53; cost $0.36): $23/share, inventory gone in 36 years
-   without the 10 MHz step-up: $9
-   2025-26 pace only ($19m/yr): $-8   |   15% growth: $53   |   cost $0.48 instead: $19
-   growth 0%: $1.25->$20  $1.53->$23  $1.80->$24
-   growth 5%: $1.25->$31  $1.53->$36  $1.80->$40
-   growth 15%: $1.25->$43  $1.53->$53  $1.80->$61
-ACCESS at 1.0x the L-band price ($0.11): $33/share
-ACCESS at 1.9x the L-band price ($0.21): $42/share
-ACCESS at 3.0x the L-band price ($0.33): $53/share
-SALE at $1.72: $153 with 3 years to cash, $167 with 2
-FAIR VALUE TODAY {'sale': 0.15, 'access': 0.35, 'none': 0.5}: $49
-   10%  sale signed (cash ~2 years out): $167
-   20%  access deal signed: $46
-   25%  nothing signed, 10 MHz window open, FCC lets satellites count: $55
-   25%  nothing signed, window open, FCC keeps terrestrial build-out: $39
-   20%  nothing signed, window still shut: $33
-12-MONTH PRICE TARGET (expected value in Dec 2027): $56
-check: options' 23% on a sale, everything else valued as access: $67
-price needs, sale vs no deal only: 71%
-SALE if half the band stays at 6 MHz because of the railroad ribbon: $121
-no deal with the 10-K exchange cost basis ($0.21/MHz-POP) instead of $0.36: $27
 tax basis estimate $212m; federal NOL $194m
 no deal $23; access $42 (both on 2,905m)
 ANCHOR: the 6 MHz Anterix can build under rules in force, sold today at Grain's $1.72:
@@ -40,10 +19,17 @@ GRID fair value, after tax, by sale odds (rows) and sale price (cols), access 35
    45%: $42  $52  $59  $75
    60%: $47  $59  $69  $90
 RANGE (sale odds 15-30% x price $0.86-1.72): $34 to $60
+RANGE before tax on the sale: $35 to $68
 ODDS $115.06 needs, by price (rows) and years to cash (1/2/3), after tax [before tax]:
    $1.30: 1y 102% [81%]  2y 115% [90%]  3y 129% [101%]
    $1.72: 1y 68% [53%]  2y 75% [59%]  3y 84% [66%]
    $2.20: 1y 49% [39%]  2y 54% [43%]  3y 60% [47%]
+   no deal at $0: a $1.72 sale with cash in 1 year needs 67% after tax [55% before]
+   no deal at $23: a $1.72 sale with cash in 1 year needs 68% after tax [53% before]
+   no deal at $40: a $1.72 sale with cash in 1 year needs 68% after tax [52% before]
+   no deal at $55: a $1.72 sale with cash in 1 year needs 68% after tax [50% before]
+   no deal at $70: a $1.72 sale with cash in 1 year needs 69% after tax [49% before]
+   a $1.72 sale with cash in 1 year is worth $149 after tax, $183 before
    no deal at $10: a $1.72 sale in 3 years needs 82%
    no deal at $23: a $1.72 sale in 3 years needs 84%
    no deal at $40: a $1.72 sale in 3 years needs 88%

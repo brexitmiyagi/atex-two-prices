@@ -1,0 +1,12 @@
+2027-05-21: P(above $150) 23%; average price below $150 $88, above $214; P(below $58) 14%
+2027-12-17: P(above $150) 22%; average price below $150 $75, above $244; P(below $58) 28%
+my value of the no-sale outcomes (access and no deal, weighted 35:45): $31
+what $115.06 says the no-sale outcomes are worth, by sale odds and value of a signed sale:
+   sale odds 15%: sale $149 -> $109  sale $183 -> $103
+   sale odds 20%: sale $149 -> $106  sale $183 -> $98
+   sale odds 25%: sale $149 -> $104  sale $183 -> $92
+   sale odds 30%: sale $149 -> $100  sale $183 -> $86
+before the Bloomberg story (25 Nov) $75.67; end of 2025 $21.83
+   nothing signed by Dec 2027, sale odds still 10% (cash 2 years out): $37
+   nothing signed by Dec 2027, sale odds still 15% (cash 2 years out): $41
+   nothing signed by Dec 2027, sale odds still 20% (cash 2 years out): $44
