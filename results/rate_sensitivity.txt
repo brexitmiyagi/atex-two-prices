@@ -1,0 +1,3 @@
+cost of equity 10%: no deal $23, access $42, sale $89 after tax; fair value $40; range $31 to $57
+cost of equity 12%: no deal $20, access $39, sale $85 after tax; fair value $37; range $29 to $54
+cost of equity 15%: no deal $18, access $36, sale $79 after tax; fair value $34; range $26 to $49

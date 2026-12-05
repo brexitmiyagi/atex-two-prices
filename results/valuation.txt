@@ -5,32 +5,36 @@ ANCHOR: the 6 MHz Anterix can build under rules in force, sold today at Grain's 
 SALE case $1.30, 10 MHz, 3 years: before tax $107; after tax $89 (tax $24/share)
    at 6 MHz: before tax $63; after tax $54
    at Grain's $1.72, 10 MHz, 3 years: before tax $152; after tax $124
-FAIR VALUE central (sale/access/no deal (0.2, 0.35, 0.45)): $43   (before tax on the sale: $46)
-   sale odds 15%: $39
-   sale odds 20%: $43
-   sale odds 30%: $49
-   access weight 20%: $40
-   access weight 50%: $46
-GRID fair value, after tax, by sale odds (rows) and sale price (cols), access 35%, rest no deal:
-   10%: $32  $34  $36  $40
-   15%: $34  $37  $39  $45
-   20%: $35  $39  $43  $50
-   30%: $38  $44  $49  $60
-   45%: $42  $52  $59  $75
-   60%: $47  $59  $69  $90
-RANGE (sale odds 15-30% x price $0.86-1.72): $34 to $60
-RANGE before tax on the sale: $35 to $68
+FAIR VALUE central (sale/access/no deal (0.2, 0.2, 0.6)): $40   (before tax on the sale: $43)
+   sale odds 15%: $36
+   sale odds 20%: $40
+   sale odds 30%: $46
+   access weight 10%: $38
+   access weight 35%: $43
+GRID fair value, after tax, by sale odds (rows) and sale price (cols), access 20%, rest no deal:
+   10%: $29  $31  $33  $37
+   15%: $31  $34  $36  $42
+   20%: $32  $36  $40  $47
+   30%: $35  $41  $46  $57
+   45%: $40  $49  $56  $72
+   60%: $44  $56  $66  $88
+RANGE (sale odds 15-30% x price $0.86-1.72): $31 to $57
+RANGE before tax on the sale: $32 to $65
 ODDS $115.06 needs, by price (rows) and years to cash (1/2/3), after tax [before tax]:
-   $1.30: 1y 102% [81%]  2y 115% [90%]  3y 129% [101%]
-   $1.72: 1y 68% [53%]  2y 75% [59%]  3y 84% [66%]
-   $2.20: 1y 49% [39%]  2y 54% [43%]  3y 60% [47%]
-   no deal at $0: a $1.72 sale with cash in 1 year needs 67% after tax [55% before]
-   no deal at $23: a $1.72 sale with cash in 1 year needs 68% after tax [53% before]
+   $1.30: 1y 106% [84%]  2y 118% [93%]  3y 133% [105%]
+   $1.72: 1y 70% [55%]  2y 78% [61%]  3y 87% [68%]
+   $2.20: 1y 50% [40%]  2y 56% [44%]  3y 62% [49%]
+   no deal at $0: a $1.72 sale with cash in 1 year needs 71% after tax [58% before]
+   no deal at $23: a $1.72 sale with cash in 1 year needs 70% after tax [55% before]
    no deal at $40: a $1.72 sale with cash in 1 year needs 68% after tax [52% before]
-   no deal at $55: a $1.72 sale with cash in 1 year needs 68% after tax [50% before]
-   no deal at $70: a $1.72 sale with cash in 1 year needs 69% after tax [49% before]
+   no deal at $55: a $1.72 sale with cash in 1 year needs 66% after tax [49% before]
+   no deal at $70: a $1.72 sale with cash in 1 year needs 64% after tax [45% before]
    a $1.72 sale with cash in 1 year is worth $149 after tax, $183 before
-   no deal at $10: a $1.72 sale in 3 years needs 82%
-   no deal at $23: a $1.72 sale in 3 years needs 84%
+   no deal at $10: a $1.72 sale in 3 years needs 86%
+   no deal at $23: a $1.72 sale in 3 years needs 87%
    no deal at $40: a $1.72 sale in 3 years needs 88%
-   no deal at $55: a $1.72 sale in 3 years needs 93%
+   no deal at $55: a $1.72 sale in 3 years needs 90%
+   step: a satellite buyer wants 900 MHz at all (SpaceX's own filings point at NextNav's band): 40% / 50% / 65%
+   step: buyer and Anterix's board agree a price: 50% / 60% / 70%
+   step: it closes in the window, past the FCC, the railroads and the phone standard: 60% / 65% / 70%
+SALE ODDS from the steps: low 12%, central 20%, high 32%
