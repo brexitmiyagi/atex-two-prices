@@ -46,8 +46,16 @@ for ps in GO:
 lo = min(ps*sale(p, FULL) + 0.35*ACC + (0.65-ps)*ND for ps in (0.15,) for p in GP)
 hi = max(ps*sale(p, FULL) + 0.35*ACC + (0.65-ps)*ND for ps in (0.30,) for p in GP)
 print(f"RANGE (sale odds 15-30% x price $0.86-1.72): ${lo:.0f} to ${hi:.0f}")
+lo_p = min(0.15*sale(p, FULL, after_tax=False) + 0.35*ACC + 0.50*ND for p in GP)
+hi_p = max(0.30*sale(p, FULL, after_tax=False) + 0.35*ACC + 0.35*ND for p in GP)
+print(f"RANGE before tax on the sale: ${lo_p:.0f} to ${hi_p:.0f}")
 print("ODDS $115.06 needs, by price (rows) and years to cash (1/2/3), after tax [before tax]:")
 for p in (1.30, 1.72, 2.20):
     print(f"   ${p:.2f}: " + "  ".join(f"{y}y {need(p, y):.0%} [{need(p, y, after_tax=False):.0%}]" for y in (1, 2, 3)))
+# The headline odds barely depend on the no deal value, because it sits on both sides of the sum.
+for nd in (0, 23, 40, 55, 70):
+    n = lambda at: (PX - 0.35*ACC - 0.65*nd) / (sale(1.72, FULL, 1, after_tax=at) - nd)
+    print(f"   no deal at ${nd}: a $1.72 sale with cash in 1 year needs {n(True):.0%} after tax [{n(False):.0%} before]")
+print(f"   a $1.72 sale with cash in 1 year is worth ${sale(1.72, FULL, 1):.0f} after tax, ${sale(1.72, FULL, 1, after_tax=False):.0f} before")
 for nd in (10, 23, 40, 55):
     print(f"   no deal at ${nd}: a $1.72 sale in 3 years needs {(PX - 0.35*ACC - 0.65*nd) / (sale(1.72, FULL) - nd):.0%}")
