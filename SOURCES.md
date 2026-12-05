@@ -40,3 +40,12 @@ Every primary document behind the post, grouped by what it proves. The full list
 - B. Riley upgrade, 12 Nov 2026: https://www.marketbeat.com/instant-alerts/analyst-anterix-nasdaq-atex-raised-to-buy-at-b-riley-financial-2026-11-12/
 - Fierce Network (New Street, Clear Street): https://www.fierce-network.com/wireless/spacex-could-be-eyeing-anterixs-spectrum-next
 - Communications Today, 3 Dec 2026: https://www.communicationstoday.co.in/spacex-eyes-anterixs-900-mhz-spectrum/
+
+## Comparable deals and the May move (dates for the floor argument)
+- AT&T to buy about $23bn of EchoStar spectrum, 26 Aug 2025: https://about.att.com/story/2025/echostar.html
+- SpaceX to buy EchoStar's AWS-4 and H-block, 8 Sep 2025: https://ir.echostar.com/node/32686
+- Amazon to acquire Globalstar, 14 Apr 2026: https://siliconangle.com/2026/04/14/amazon-acquire-internet-satellite-operator-globalstar-11-6b/
+- Anterix and Lynk Global receive FCC approval to test satellite direct-to-device in 900 MHz, 18 May 2026: https://www.globenewswire.com/news-release/2026/05/18/3296514/0/en/Anterix-and-Lynk-Global-Receive-FCC-Approval-to-Test-900-MHz-Satellite-Enabled-Direct-to-Device-Enterprise-Communications.html
+- Anterix Q4 FY26 call, 11 Jun 2026 (transcript): https://www.fool.com/earnings/call-transcripts/2026/06/11/anterix-atex-q4-2026-earnings-transcript/
+- Ligado files for Chapter 11 and strikes its AST SpaceMobile deal, Jan 2025: https://www.satellitetoday.com/finance/2025/01/06/ligado-files-for-chapter-11-makes-deal-with-ast-spacemobile-for-mss-spectrum
+- Insider Form 4s, Guttman-McCabe: https://www.sec.gov/Archives/edgar/data/1304492/000182849026000008/wk-form4_1781737905.xml and https://www.sec.gov/Archives/edgar/data/1304492/000182849026000019/wk-form4_1787863459.xml

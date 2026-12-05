@@ -12,7 +12,7 @@ How to check the outcome: in the RAN#115 document list, look for the n106 5 MHz 
 
 ## Version A: approved
 
-Update on my ATEX Sell. 3GPP approved the 5 MHz channel for band n106 at its March plenary. That was one of the three steps on the path to 10 MHz I set out in December, and my table said it would move fair value to about $47 from $43. That's where I have it now. The stock is $[price].
+Update on my ATEX Sell. 3GPP approved the 5 MHz channel for band n106 at its March plenary. That was one of the three steps on the path to 10 MHz I set out in December, and my table said it would move fair value to about $44 from $40. That's where I have it now. The stock is $[price].
 
 What it doesn't change: there are still [no / N] 10 MHz licenses granted, LTE band 106 still tops out at 3 MHz, and the railroads' channel still needs a deal. Phones and chipsets have to pick the new channel up, which takes a product cycle.
 
@@ -22,7 +22,7 @@ The next things I'm watching are [the FCC filing window / first 5x5 grants / any
 
 ## Version B: slipped (postponed, or not on the agenda)
 
-Update on my ATEX Sell. The 5 MHz channel for band n106 didn't go through at 3GPP's March plenary. [It was postponed / it wasn't submitted as a formal change.] My table didn't have a row for a slip, so I'm saying what I do with it: I keep the sale odds where they were and push my expected cash date back by about three months, one plenary cycle. That takes fair value to about $42 from $43 (what_changes.py with cash 3.25 years out).
+Update on my ATEX Sell. The 5 MHz channel for band n106 didn't go through at 3GPP's March plenary. [It was postponed / it wasn't submitted as a formal change.] My table didn't have a row for a slip, so I'm saying what I do with it: I keep the sale odds where they were and push my expected cash date back by about three months, one plenary cycle. That takes fair value to about $39 from $40 (what_changes.py with cash 3.25 years out).
 
 The next chance is [the next RAN plenary; check the date on 3GPP's meeting calendar]. Until a 5 MHz channel exists, a 10 MHz license is worth no more to a standard phone than a 6 MHz one. The stock is $[price]. Model and data: github.com/brexitmiyagi/atex-two-prices.
 
@@ -30,7 +30,7 @@ The next chance is [the next RAN plenary; check the date on 3GPP's meeting calen
 
 ## Version C: something bigger happened first
 If SpaceX and Anterix announce a deal, or appear together in the FCC docket before March, skip A and B. Post the matching row from the "What Changes My Number" table instead:
-- appearing together in the docket: $58
+- appearing together in the docket: $55 (and the call ends)
 - signed sale at $1.30: $107
 - signed sale at $1.72: $149
 
