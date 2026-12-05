@@ -1,6 +1,6 @@
 # atex-two-prices
 
-This backs my Seeking Alpha piece on Anterix (ATEX), December 2026. The argument is that ATEX's own options put about a one-in-five chance on the stock trading above $150 by the end of 2027, roughly where a signed sale at Grain's $1.72 per MHz-POP would take it, which is close to my own 15-30% sale odds. Where the market and I differ is what Anterix is worth without a sale: the options average about $75 to $90 in those outcomes, and I get about $37 to $44 with nothing signed by the end of 2027. Fair value $34 to $60 with a sale taxed, $35 to $68 without. The cross-checks: the 6 MHz spectrum Anterix can build under rules in force, valued as if built and sold today at Grain's price, is about $118 a share before tax and $98 after, and on my no-sale values $115.06 needs about even odds before tax (two in three after) on a Grain-priced sale with cash in a year.
+This backs my Seeking Alpha piece on Anterix (ATEX), December 2026. The argument is that ATEX's own options put about a one-in-five chance on the stock trading above $150 by the end of 2027, roughly where a signed sale at Grain's $1.72 per MHz-POP would take it, which is close to my own 15-30% sale odds. Where the market and I differ is what Anterix is worth without a sale: the options average about $75 to $90 in those outcomes, and I get about $37 to $44 with nothing signed by the end of 2027. Fair value $34 to $60 with a sale taxed, $35 to $68 without; 12-month target $48 ($53 untaxed). The firmest evidence for the floor is the market's own price after the FCC created the 10 MHz license and before the satellite story: $34 to $48 from 19 February to 30 April 2026. The cross-checks: the 6 MHz spectrum Anterix can build under rules in force, valued as if built and sold today at Grain's price, is about $118 a share before tax and $98 after, and on my no-sale values $115.06 needs about even odds before tax (two in three after) on a Grain-priced sale with cash in a year.
 
 atex_valuation_model.xlsx is the same valuation as a spreadsheet. Change the blue inputs and the odds table, grid and what-changes table update. It matches valuation.py and what_changes.py. Both now use the same 2,905m inventory in every case and charge tax on every case: the no deal and access cases at 21% after NOLs, and the sale case on the gain over an estimated $212m tax basis with federal NOLs offsetting up to 80% of it.
 
@@ -16,11 +16,11 @@ two_prices.py prints the T-Mobile to Grain price, the Grain to SpaceX price and 
 
 implied_price.py prints Anterix's market cap, enterprise value, EV per MHz-POP and the value added from 25 Nov to 4 Dec.
 
-utility_pace.py prints contract value signed since Dec 2020, the yearly pace against cash spend, and the no deal value.
+utility_pace.py prints contract value signed since Dec 2020, the yearly pace against cash spend, the no deal value and the runway (cash plus contracted cash against opex plus clearing).
 
 deal_value.py prints the per share value of a satellite sale, the odds $115.06 needs, the value at T-Mobile's price and the sale price that justifies $115.06.
 
-insiders.py prints 2026 open market sales and purchases from Form 4s, how much was outside 10b5-1 plans, and the buyback history.
+insiders.py prints 2026 open market sales and purchases from Form 4s, how much was outside 10b5-1 plans, and the buyback history. The post's insider figures ($34.9m sold, $32.9m outside plans, Guttman-McCabe's $19.7m on 15 June and 25 August) come from here, with every Form 4 link in data/form4_2026.csv.
 
 scs_supply.py prints how much spectrum FCC 26-71 would add for direct to device.
 
@@ -34,7 +34,13 @@ access_comp.py prices satellite access from AST SpaceMobile's Ligado deal, per M
 
 model.py builds the no deal value (contracted cash, the utility sell-down over the 2,905m inventory, taxed at 21% after the $194.2m federal NOL) and the access case (also taxed). valuation.py is the valuation in the post: the anchor before and after tax, the sale case before and after tax, the central fair value ($43 at 20/35/45), the 15-30% sale-odds values, the access-weight sensitivity, the after-tax grid and range ($34-60), the before-tax range ($35-68), the odds $115.06 needs by sale price and years to cash, after tax with the before-tax figure, and how little those odds move as the no deal value changes.
 
-floor_implied.py is the options cross-check in the post. It turns the 4 Dec 2026 option prices into a risk-neutral distribution for May and December 2027, prints the chance of finishing above $150 and the average price below and above it, and compares that with my value of the no-sale outcomes and with what $115.06 implies for them. Risk-neutral, wide spreads, a quadratic smile: a cross-check, not a measurement.
+post_order_price.py prints what the stock did after the FCC created the 10 MHz license on 18 Feb 2026: $34.44 to $48.32 over the ten weeks to 30 April, the climb through May, the 26% jump on the 11 June results call, and the range before and after the Bloomberg story. data/atex_closes_2026.csv is every 2026 close from Yahoo Finance's chart API, checked against Seeking Alpha's price history.
+
+options_modelfree.py is the options check the post relies on. No fitted curve: the chance of finishing above $150 comes straight from call spreads at listed strikes, with bid-ask bounds, and the average price below $150 from the $150 put. At mid prices it's 21% to 25% above $150 and an average of $74 to $88 below; across the bid-ask the chance runs from about 3% to 47%. That's why the post calls the options a soft check.
+
+price_target.py is the 12-month target: the probability-weighted value in December 2027 across four states (sale signed, access signed, nothing signed with 10 MHz issued, nothing signed with 10 MHz stuck). $48 after tax, $53 before. It also prints the Hold rule: Hold at $60 or lower.
+
+floor_implied.py is the earlier version of the options cross-check, with a fitted curve. It turns the 4 Dec 2026 option prices into a risk-neutral distribution for May and December 2027, prints the chance of finishing above $150 and the average price below and above it, and compares that with my value of the no-sale outcomes and with what $115.06 implies for them. Risk-neutral, wide spreads, a quadratic smile: a cross-check, not a measurement.
 
 deal_value.py is my first pass (untaxed, 3,000m MHz-POPs, two years to cash). It's kept for reference and valuation.py replaces it.
 
