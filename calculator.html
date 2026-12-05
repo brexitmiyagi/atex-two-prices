@@ -69,12 +69,12 @@ a{color:var(--sale)}
       <h2>The sale</h2>
       <div class="ctl"><label for="px">Price per MHz-POP <output id="o_px"></output></label><input type="range" id="px" min="0.70" max="2.60" step="0.02" value="1.30"><small>T-Mobile to Grain about $0.78; 600 MHz auction $0.93; Grain to SpaceX $1.72.</small></div>
       <div class="ctl"><label for="yr">Years until cash <output id="o_yr"></output></label><input type="range" id="yr" min="0.5" max="5" step="0.25" value="3"></div>
-      <div class="ctl"><label>Spectrum sold</label><div class="seg" id="g_mhz"><button type="button" data-v="10" aria-pressed="true">10 MHz</button><button type="button" data-v="6" aria-pressed="false">6 MHz only</button></div></div>
+      <div class="ctl"><label for="q">Chance 10 MHz becomes usable <output id="o_q"></output></label><input type="range" id="q" min="0" max="100" step="5" value="75"><small>Otherwise a sale or access deal is on 6 MHz. Needs the FCC window, the 5 MHz channel in 3GPP and the railroads.</small></div>
       <div class="ctl"><label>Tax on the sale</label><div class="seg" id="g_tax"><button type="button" data-v="1" aria-pressed="true">Taxed (license sale)</button><button type="button" data-v="0" aria-pressed="false">Untaxed</button></div></div>
 
       <h2>If there's no sale</h2>
       <div class="ctl"><label for="pa">Weight on an access deal <output id="o_pa"></output></label><input type="range" id="pa" min="0" max="60" step="1" value="20"><small>A satellite company pays to use the spectrum, worth <output id="o_accv"></output> a share.</small></div>
-      <div class="ctl"><label for="nd">Value of the utility business alone <output id="o_nd"></output></label><input type="range" id="nd" min="-10" max="110" step="1" value="23"><small>$23 at the 2020-26 signing pace; negative at the 2025-26 pace; $53 with 15% a year growth.</small></div>
+      <div class="ctl"><label for="nd">Value of the utility business alone <output id="o_nd"></output></label><input type="range" id="nd" min="-10" max="110" step="1" value="40"><small>$40 with 8% a year growth in signings, the rate that matches the market's April price. $19 with no growth, $50 with 15%.</small></div>
       <div class="ctl"><label for="spx">Share price</label><input class="num" type="number" id="spx" min="1" step="0.01" value="115.06" inputmode="decimal"></div>
       <button type="button" class="reset" id="reset">Reset to my numbers</button>
     </form>
@@ -90,15 +90,15 @@ a{color:var(--sale)}
 
       <h2>Fair value by sale odds and sale price</h2>
       <div class="scroll"><table id="grid"></table></div>
-      <p class="note">How it works: a sale nets the sale price times the inventory (2,905m MHz-POPs at 10 MHz, 60% of that at 6 MHz), less up to $0.93 per MHz-POP on 28% of it paid to the Treasury, $250m of clearing and, if taxed, 21% of the gain over an estimated $212m tax basis after $194m of federal losses (capped at 80% of the gain). It's discounted at 10% a year, cash of $107m is added, and the total is divided by 20.4m diluted shares. Fair value weights the sale, access and no-deal values by your odds. Inputs come from Anterix, T-Mobile, SpaceX and AST SpaceMobile filings as of December 4, 2026. The code and data are at <a href="https://github.com/brexitmiyagi/atex-two-prices">github.com/brexitmiyagi/atex-two-prices</a>. This is a model for thinking about the stock, not investment advice.</p>
+      <p class="note">How it works: a sale nets the sale price times the inventory (2,905m MHz-POPs at 10 MHz, 60% of that at 6 MHz, weighted by your chance that 10 MHz becomes usable), less up to $0.93 per MHz-POP on 28% of it paid to the Treasury, $250m of clearing and, if taxed, 21% of the gain over an estimated $212m tax basis after $194m of federal losses (capped at 80% of the gain). It's discounted at 10% a year, cash of $107m is added, and the total is divided by 20.4m diluted shares. Fair value weights the sale, access and no-deal values by your odds. Inputs come from Anterix, T-Mobile, SpaceX and AST SpaceMobile filings as of December 4, 2026. The code and data are at <a href="https://github.com/brexitmiyagi/atex-two-prices">github.com/brexitmiyagi/atex-two-prices</a>. This is a model for thinking about the stock, not investment advice.</p>
     </section>
   </div>
 </div></div>
 
 <script>
 {
-const C={inv:2905,awpShare:0.28,awpCap:0.93,clear:250,basis:211.8087,nol:194.2,tax:0.21,cash:107.467,sh:20.40726,r:0.10,acc:41.95};
-const D={s1:50,s2:60,s3:65,px:1.30,yr:3,pa:20,nd:23,spx:115.06,mhz:10,taxed:1};
+const C={inv:2905,awpShare:0.28,awpCap:0.93,clear:250,basis:211.8087,nol:194.2,tax:0.21,cash:107.467,sh:20.40726,r:0.10,accAdd:19.42};
+const D={s1:50,s2:60,s3:65,px:1.30,yr:3,pa:20,nd:40,spx:115.06,q:75,taxed:1};
 const $=id=>document.getElementById(id);
 let st={...D};
 const money=v=>(v<0?'-$':'$')+Math.abs(v).toFixed(0);
@@ -109,17 +109,18 @@ function sale(price,yrs,inv,taxed){
   return ((gross-t)/Math.pow(1+C.r,yrs)+C.cash)/C.sh;
 }
 function calc(o){
-  const inv=o.mhz===10?C.inv:C.inv*0.6, ps=o.s1*o.s2*o.s3/1e6, pa=o.pa/100;
-  const pn=Math.max(0,1-ps-pa), sv=sale(o.px,o.yr,inv,o.taxed);
-  const fv=ps*sv+pa*C.acc+pn*o.nd;
-  const need=(o.spx-pa*C.acc-(1-pa)*o.nd)/(sv-o.nd);
-  return {ps,pa,pn,sv,fv,need,inv};
+  const q=o.q/100, ps=o.s1*o.s2*o.s3/1e6, pa=o.pa/100;
+  const pn=Math.max(0,1-ps-pa), sv=q*sale(o.px,o.yr,C.inv,o.taxed)+(1-q)*sale(o.px,o.yr,C.inv*0.6,o.taxed);
+  const acc=o.nd+C.accAdd*(q+0.6*(1-q));
+  const fv=ps*sv+pa*acc+pn*o.nd;
+  const need=(o.spx-pa*acc-(1-pa)*o.nd)/(sv-o.nd);
+  return {ps,pa,pn,sv,fv,need,acc,q};
 }
 function render(){
   const k=calc(st);
   $('o_s1').textContent=st.s1+'%';$('o_s2').textContent=st.s2+'%';$('o_s3').textContent=st.s3+'%';
   $('o_px').textContent='$'+st.px.toFixed(2);$('o_yr').textContent=st.yr+(st.yr===1?' year':' years');
-  $('o_pa').textContent=st.pa+'%';$('o_accv').textContent=money(C.acc);$('o_nd').textContent=money(st.nd);
+  $('o_pa').textContent=st.pa+'%';$('o_accv').textContent=money(k.acc);$('o_q').textContent=st.q+'%';$('o_nd').textContent=money(st.nd);
   $('r_fv').textContent=money(k.fv);$('r_ps').textContent=(k.ps*100).toFixed(0)+'%';
   $('r_need').textContent=k.need>1?'Not reachable':(k.need<0?'None':(k.need*100).toFixed(0)+'%');
   const gap=k.fv/st.spx-1;
@@ -133,11 +134,11 @@ function render(){
 }
 function drawGrid(k){
   const odds=[0.10,0.15,0.20,0.30,0.45,0.60], prices=[0.86,1.10,1.30,1.72,2.20];
-  const inv=k.inv, pa=st.pa/100;
+  const pa=st.pa/100, q=k.q;
   let h='<thead><tr><th>Sale odds</th>'+prices.map(p=>`<th>$${p.toFixed(2)}</th>`).join('')+'</tr></thead><tbody>';
   for(const o of odds){
     h+=`<tr><td>${(o*100).toFixed(0)}%</td>`+prices.map(p=>{
-      const val=o*sale(p,st.yr,inv,st.taxed)+pa*C.acc+Math.max(0,1-o-pa)*st.nd;
+      const val=o*(q*sale(p,st.yr,C.inv,st.taxed)+(1-q)*sale(p,st.yr,C.inv*0.6,st.taxed))+pa*k.acc+Math.max(0,1-o-pa)*st.nd;
       const me=Math.abs(o-k.ps)<0.026&&Math.abs(p-st.px)<0.11;
       return `<td${me?' class="me"':''}>${money(val)}</td>`;}).join('')+'</tr>';
   }
@@ -146,7 +147,7 @@ function drawGrid(k){
 const s=$('fig');
 function draw(){
   const k=calc(st), W=s.clientWidth, H=s.clientHeight;
-  const pts=[{l:'No deal',v:st.nd,c:'var(--nd)',w:k.pn},{l:'Access',v:C.acc,c:'var(--acc)',w:k.pa},{l:'Sale',v:k.sv,c:'var(--sale)',w:k.ps}];
+  const pts=[{l:'No deal',v:st.nd,c:'var(--nd)',w:k.pn},{l:'Access',v:k.acc,c:'var(--acc)',w:k.pa},{l:'Sale',v:k.sv,c:'var(--sale)',w:k.ps}];
   const hi=Math.max(st.spx,k.sv,k.fv,60)*1.08, lo=Math.min(0,st.nd)*1.1;
   const m={l:16,r:16}, x=v=>m.l+(v-lo)/(hi-lo)*(W-m.l-m.r);
   const axisY=H-34, ticks=[];
@@ -172,12 +173,12 @@ function draw(){
   s.innerHTML=`<svg viewBox="0 0 ${W} ${H}" aria-hidden="true">${g}</svg>`;
 }
 const figObs=new ResizeObserver(draw);figObs.observe(s);
-['s1','s2','s3','px','yr','pa','nd'].forEach(id=>$(id).addEventListener('input',e=>{st[id]=parseFloat(e.target.value);render();}));
+['s1','s2','s3','px','yr','pa','nd','q'].forEach(id=>$(id).addEventListener('input',e=>{st[id]=parseFloat(e.target.value);render();}));
 $('spx').addEventListener('input',e=>{const v=parseFloat(e.target.value);if(v>0){st.spx=v;render();}});
 function seg(id,key){$(id).addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;st[key]=parseFloat(b.dataset.v);$(id).querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));render();});}
-seg('g_mhz','mhz');seg('g_tax','taxed');
-$('reset').addEventListener('click',()=>{st={...D};['s1','s2','s3','px','yr','pa','nd','spx'].forEach(id=>$(id).value=D[id]);
-  [['g_mhz','10'],['g_tax','1']].forEach(([g,v])=>$(g).querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.v===v)));render();});
+seg('g_tax','taxed');
+$('reset').addEventListener('click',()=>{st={...D};['s1','s2','s3','px','yr','pa','nd','spx','q'].forEach(id=>$(id).value=D[id]);
+  [['g_tax','1']].forEach(([g,v])=>$(g).querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.v===v)));render();});
 render();
 }
 </script>
