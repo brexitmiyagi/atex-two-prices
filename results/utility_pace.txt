@@ -2,3 +2,4 @@
 run-rate cash opex $38m + clearing $24m = $62m a year
 3bn MHz-POPs at $1.4 = $4.2bn, or 55 years at the utility pace
 end-2025 price $21.83 for a 6 MHz utility story, scaled to 10 MHz: $36.38
+cash $107m + still due $33m = $141m; at $62m a year that's 2.3 years with no new contracts, 3.3 years at the 2025-26 signing pace

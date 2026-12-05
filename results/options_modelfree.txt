@@ -1,0 +1,14 @@
+2027-05-21 (T=0.46y)
+   above $150 from the $145/$155 call spread: 23% at mids, 0% to 62% across the bid-ask
+   above $150 from the $140/$160 call spread: 23% at mids, 3% to 42% across the bid-ask
+   average price in the outcomes below $150 (put at mid $46.85): $88
+      with the put at $44.70 and 15% above $150: $96
+      with the put at $49.00 and 30% above $150: $79
+   put-call parity check at $115: C - P at mids 2.45 vs df x (F - K) 2.16
+2027-12-17 (T=1.04y)
+   above $150 from the $145/$155 call spread: 21% at mids, 0% to 66% across the bid-ask
+   above $150 from the $140/$160 call spread: 25% at mids, 3% to 47% across the bid-ask
+   average price in the outcomes below $150 (put at mid $54.80): $74
+      with the put at $52.50 and 15% above $150: $86
+      with the put at $57.10 and 30% above $150: $65
+   put-call parity check at $115: C - P at mids 5.30 vs df x (F - K) 4.73

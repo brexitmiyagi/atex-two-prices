@@ -1,0 +1,7 @@
+day of the FCC order, 18 Feb 2026: 32.88
+19 Feb to 30 Apr 2026 (about ten weeks after the order): $34.44 to $48.32, average $39.54 (50 closes)
+May 2026: $48.38 to $65.04, average $57.16 (20 closes)
+19 Feb to 10 Jun 2026 (everything before the June results call): $34.44 to $67.95, average $46.79 (78 closes)
+June 11 results call: $64.78 -> $81.44 (+26%)
+11 Jun to 25 Nov 2026 (before the Bloomberg story): $67.37 to $108.21, average $86.99 (117 closes)
+26 Nov to 4 Dec 2026: $83.67 to $115.06, average $103.39 (6 closes)
