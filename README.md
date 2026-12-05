@@ -1,6 +1,6 @@
 # atex-two-prices
 
-This backs my Seeking Alpha piece on Anterix (ATEX), December 2026. The argument is that at $115.06 the stock sits about where a certain, immediate sale at Grain's $1.72 per MHz-POP would put it, valuing the 6 MHz spectrum Anterix can build under rules in force as if it were built and sold today (about $118 a share before tax and $98 after, a generous upper bound since most of it isn't built). Everything above that depends on 10 MHz licenses that don't exist yet: an FCC filing window, a 5 MHz channel in the 3GPP standard and a deal with the railroads.
+This backs my Seeking Alpha piece on Anterix (ATEX), December 2026. The argument is that ATEX's own options put about a one-in-five chance on the stock trading above $150 by the end of 2027, roughly where a signed sale at Grain's $1.72 per MHz-POP would take it, which is close to my own 15-30% sale odds. Where the market and I differ is what Anterix is worth without a sale: the options average about $75 to $90 in those outcomes, and I get about $37 to $44 with nothing signed by the end of 2027. Fair value $34 to $60 with a sale taxed, $35 to $68 without. The cross-checks: the 6 MHz spectrum Anterix can build under rules in force, valued as if built and sold today at Grain's price, is about $118 a share before tax and $98 after, and on my no-sale values $115.06 needs about even odds before tax (two in three after) on a Grain-priced sale with cash in a year.
 
 atex_valuation_model.xlsx is the same valuation as a spreadsheet. Change the blue inputs and the odds table, grid and what-changes table update. It matches valuation.py and what_changes.py. Both now use the same 2,905m inventory in every case and charge tax on every case: the no deal and access cases at 21% after NOLs, and the sale case on the gain over an estimated $212m tax basis with federal NOLs offsetting up to 80% of it.
 
@@ -32,7 +32,11 @@ options_implied.py fits a volatility smile to ATEX option prices (4 Dec 2026 clo
 
 access_comp.py prices satellite access from AST SpaceMobile's Ligado deal, per MHz-POP.
 
-model.py builds the no deal value (contracted cash, the utility sell-down over the 2,905m inventory, taxed at 21% after the $194.2m federal NOL) and the access case (also taxed), and keeps my earlier five-state tree for reference. valuation.py is the valuation in the post: the anchor before and after tax, the sale case before and after tax, the central fair value ($43 at 20/35/45), the 15-30% sale-odds values, the access-weight sensitivity, the after-tax grid and range ($34-60), and the odds $115.06 needs by sale price and years to cash, after tax with the before-tax figure.
+model.py builds the no deal value (contracted cash, the utility sell-down over the 2,905m inventory, taxed at 21% after the $194.2m federal NOL) and the access case (also taxed). valuation.py is the valuation in the post: the anchor before and after tax, the sale case before and after tax, the central fair value ($43 at 20/35/45), the 15-30% sale-odds values, the access-weight sensitivity, the after-tax grid and range ($34-60), the before-tax range ($35-68), the odds $115.06 needs by sale price and years to cash, after tax with the before-tax figure, and how little those odds move as the no deal value changes.
+
+floor_implied.py is the options cross-check in the post. It turns the 4 Dec 2026 option prices into a risk-neutral distribution for May and December 2027, prints the chance of finishing above $150 and the average price below and above it, and compares that with my value of the no-sale outcomes and with what $115.06 implies for them. Risk-neutral, wide spreads, a quadratic smile: a cross-check, not a measurement.
+
+deal_value.py is my first pass (untaxed, 3,000m MHz-POPs, two years to cash). It's kept for reference and valuation.py replaces it.
 
 base_rates.py prints what happened to the spectrum holders publicly linked to satellite buyers in 2025-26 (data/base_rates.csv, with sources). Anterix is listed but left out of the count. The post uses these as precedents, not as a probability. Six cases and my own categories don't make a statistic.
 
@@ -158,4 +162,4 @@ Prices are closes as of 4 Dec 2026.
 
 ## Corrections
 
-None so far.
+6 Dec 2026. model.py used to print an earlier five-state tree (a $49 fair value, a $56 twelve-month target and an untaxed sale at $1.72) every time valuation.py imported it, so results/valuation.txt carried numbers that didn't match the post. The tree is gone, model.py only builds the no deal and access cases, and results/ is rerun. The post's 15% growth case for the no deal value is $53, not $55 as an earlier draft said.
