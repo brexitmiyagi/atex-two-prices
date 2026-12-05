@@ -1,0 +1,60 @@
+APRIL state: sale odds 7.5%, no deal $15.2, sale $51; fair value $20.2 (before tax $20.8)
+   stock 19 Feb-30 Apr: $34.44 to $48.32; 30 Apr close $48.32
+    +1.2  18 May: FCC test license for Lynk satellite direct-to-device in Anterix's band  -> fair value $21.5 (sale odds 8.8%, no deal $15.2)
+    +3.2  Oct: Grain agrees to resell its 800 MHz to SpaceX at $1.72 per MHz-POP  -> fair value $24.6 (sale odds 11.2%, no deal $15.2)
+    +2.3  Oct-Nov: 3GPP radio group endorses the draft 5 MHz n106 channel  -> fair value $26.9 (sale odds 12.4%, no deal $16.4)
+    +3.1  2 Nov: OMB approves the 10 MHz application form  -> fair value $30.0 (sale odds 13.5%, no deal $18.5)
+    +1.6  Checked: 40% of counties cleared holds by county count, not in big counties  -> fair value $31.6 (sale odds 14.6%, no deal $19.2)
+    +3.0  27 Nov: Bloomberg reports Anterix in talks with 'all the right parties'  -> fair value $34.6 (sale odds 19.5%, no deal $19.2)
+    +0.0  Apr-Sep: no new utility agreements in the filings (growth assumption left unchanged)  -> fair value $34.6 (sale odds 19.5%, no deal $19.2)
+DECEMBER state: fair value $34.6 (before tax $37.7); stock $115.06
+   my model adds $14.3 a share from April; the stock added $66.74 from 30 Apr
+FAIR VALUE (after tax) by utility signing growth (rows) and sale odds (cols), December state otherwise:
+   growth 0%: $29  $35  $41  $50
+   growth 5%: $41  $46  $51  $58
+   growth 10%: $50  $54  $57  $63
+   growth 15%: $56  $60  $63  $67
+   at 0% growth, no sale odds reach $115.06
+   at 5% growth, no sale odds reach $115.06
+   at 15% growth, no sale odds reach $115.06
+   at 0% growth and Grain's $1.72, $115.06 needs sale odds of 99%
+   at 5% growth and Grain's $1.72, $115.06 needs sale odds of 99%
+   at 15% growth and Grain's $1.72, $115.06 needs sale odds of 99%
+CALIBRATED: utility growth of 8.3% a year makes April fair value $39.5, the market's average from the order to 30 Apr
+    +1.0  18 May: FCC test license for Lynk satellite direct-to-device in Anterix's band
+    +2.7  Oct: Grain agrees to resell its 800 MHz to SpaceX at $1.72 per MHz-POP
+    +2.0  Oct-Nov: 3GPP radio group endorses the draft 5 MHz n106 channel
+    +2.5  2 Nov: OMB approves the 10 MHz application form
+    +1.3  Checked: 40% of counties cleared holds by county count, not in big counties
+    +2.0  27 Nov: Bloomberg reports Anterix in talks with 'all the right parties'
+    +0.0  Apr-Sep: no new utility agreements in the filings (growth assumption left unchanged)
+   December fair value at 8.3% growth: $51.0 after tax, $54.1 before tax
+   range, sale odds 15-30%, price $0.86-1.72, growth 0% to 8%: $27 to $65
+   12-month target, fair value rolled forward a year at 10%: $56
+   growth 0%: a Grain-priced sale with cash in a year needs 80% odds to justify $115.06
+   growth 8%: a Grain-priced sale with cash in a year needs 76% odds to justify $115.06
+DECEMBER (calibrated): no deal $39.5; sale $80 after tax; sale odds 19.5%; q 75%
+TWO-WAY TABLE, fair value after tax: utility growth (rows) x sale odds (cols 10/20/30/45%)
+   0.0%: $29  $35  $41  $50
+   5.0%: $41  $46  $51  $58
+   8.3%: $47  $51  $55  $61
+   15.0%: $56  $60  $63  $67
+WHAT CHANGES MY NUMBER (from the calibrated December state):
+   Today: $51
+   No FCC effective-date notice by 31 Mar 2027: $48
+   FCC adopts its proposal that satellites can't meet build-out: $49
+   No new utility agreement reported for the December quarter: $44
+   3GPP approves the 5 MHz n106 channel (March plenary): $53
+   Anterix files 10 MHz applications in two of the ten largest counties: $53
+   Anterix and AAR file an agreement on the ribbon channel: $55
+   Utility signings run above $76m a year again: $59
+   SpaceX and Anterix appear together in an FCC filing (ends the call): $56
+   Signed sale at $1.30, closing in about a year: $96 after tax ($115 before)
+   Signed sale at $1.72, closing in about a year: $135 after tax ($164 before)
+   full 10 MHz certain, Grain's price, cash in a year: $149 after tax, $183 before
+RATING RULE: 12-month target $56; Sell above $70 (25% over target), Hold $42 to $70, Buy below $42
+PAYOFF from $115.06: to target -51%; to the low end of the range -77%; signed sale at $1.72 with full 10 MHz +30% after tax, +59% before
+WHAT $115.06 IMPLIES: with my sale odds, the no-sale outcomes would have to be worth about $124
+December access value $57.0; no deal at 0% growth $19.2, at 15% $50.0
+cost of equity 12%: fair value $45.8 (growth held at 8.3%)
+cost of equity 15%: fair value $39.8 (growth held at 8.3%)
