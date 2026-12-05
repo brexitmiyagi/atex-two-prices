@@ -23,7 +23,7 @@ def iv(p, F, K, T, df, call):
         if bs(F, K, m, T, df, call) > p: hi = m
         else: lo = m
     return m
-MINE = (0.35*v.ACC + 0.45*v.ND) / 0.80     # my value of the no-sale outcomes, access and no deal weighted as in the post
+MINE = (v.PA*v.ACC + (0.80 - v.PA)*v.ND) / 0.80     # my value of the no-sale outcomes, access and no deal weighted as in the post
 for exp, T in (('2027-05-21', 0.46), ('2027-12-17', 1.03)):
     F, df = S*math.exp(r*T), math.exp(-r*T); x, y = [], []
     for q in rows:
@@ -41,7 +41,7 @@ for exp, T in (('2027-05-21', 0.46), ('2027-12-17', 1.03)):
     p_hi = dens[~lo].sum(); m_lo = (ks[lo]*dens[lo]).sum()/dens[lo].sum(); m_hi = (ks[~lo]*dens[~lo]).sum()/dens[~lo].sum()
     p58 = dens[ks < 58].sum()
     print(f"{exp}: P(above ${CUT:.0f}) {p_hi:.0%}; average price below ${CUT:.0f} ${m_lo:.0f}, above ${m_hi:.0f}; P(below $58) {p58:.0%}")
-print(f"my value of the no-sale outcomes (access and no deal, weighted 35:45): ${MINE:.0f}")
+print(f"my value of the no-sale outcomes (access and no deal, weighted as in valuation.py): ${MINE:.0f}")
 print("what $115.06 says the no-sale outcomes are worth, by sale odds and value of a signed sale:")
 for ps in (0.15, 0.20, 0.25, 0.30):
     print(f"   sale odds {ps:.0%}: " + "  ".join(f"sale ${sv:.0f} -> ${(S - ps*sv)/(1-ps):.0f}" for sv in (v.sale(1.72, v.FULL, 1), v.sale(1.72, v.FULL, 1, after_tax=False))))
@@ -49,4 +49,4 @@ print(f"before the Bloomberg story (25 Nov) ${I['price_2026_11_25']:.2f}; end of
 # The options' "below $150" outcomes include a stock with no sale yet that could still get one later. On my numbers,
 # with nothing signed by December 2027 and the sale odds still open, the stock is worth:
 for ps in (0.10, 0.15, 0.20):
-    print(f"   nothing signed by Dec 2027, sale odds still {ps:.0%} (cash 2 years out): ${ps*v.sale(1.30, v.FULL, 2) + 0.35*v.ACC + (0.65-ps)*v.ND:.0f}")
+    print(f"   nothing signed by Dec 2027, sale odds still {ps:.0%} (cash 2 years out): ${ps*v.sale(1.30, v.FULL, 2) + v.PA*v.ACC + (1 - v.PA - ps)*v.ND:.0f}")

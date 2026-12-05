@@ -4,7 +4,7 @@ import io, contextlib
 with contextlib.redirect_stdout(io.StringIO()):
     import valuation as v
 ND, ACC, FULL = v.ND, v.ACC, v.FULL
-def fv(ps, pa=0.35, price=1.30, years=3):
+def fv(ps, pa=v.PA, price=1.30, years=3):
     return ps * v.sale(price, FULL, years) + pa * ACC + (1 - ps - pa) * ND
 EVENTS = [
     ("Today", fv(0.20)),
