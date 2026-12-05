@@ -53,3 +53,8 @@ federal_nol,194.2,usd_m,ATEX FY26 10-K income taxes note (federal NOL carryforwa
 intangibles_book,317.823,usd_m,ATEX 10-Q Q2 FY27 (indefinite-lived intangible assets at 30 Sep 2026; SEC XBRL)
 dtl_intangibles,22.263,usd_m,ATEX FY26 10-K (deferred tax liability on indefinite-lived intangible assets at 31 Mar 2026)
 tax_rate,0.21,share,US federal corporate rate (state tax ignored)
+fy26_spectrum_revenue,6.501,usd_m,ATEX FY26 10-K results of operations
+fy26_operating_expenses,52.726,usd_m,ATEX FY26 10-K results of operations
+fy26_gain_on_exchange,105.419,usd_m,ATEX FY26 10-K (gain on exchange of intangible assets net; narrowband for broadband licenses)
+fy26_gain_on_sale,34.780,usd_m,ATEX FY26 10-K (gain on sale of intangible assets net)
+fy26_net_income,90.635,usd_m,ATEX FY26 10-K
