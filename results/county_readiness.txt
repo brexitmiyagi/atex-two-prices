@@ -1,0 +1,7 @@
+Anterix 3x3, no utility: 38 counties (1.2%), 14.8m people (4.5%)
+Utility 3x3: 393 counties (12.5%), 41.0m people (12.4%)
+No third parties on file: 2363 counties (75.2%), 131.4m people (39.6%)
+Third parties under 0.5 MHz: 319 counties (10.1%), 94.9m people (28.6%)
+Third parties 0.5 MHz+: 31 counties (1.0%), 49.4m people (14.9%)
+licensed or with no third party on file (upper bound on 'cleared'): 89% of counties, 56% of people; management says 40% of counties
+of the 100 most populous counties: 63 have third-party stations on the downlink, 18 have none on file, 19 are 3x3 licensed
