@@ -40,6 +40,14 @@ options_modelfree.py is the options check the post relies on. No fitted curve: t
 
 price_target.py is the 12-month target: the probability-weighted value in December 2027 across four states (sale signed, access signed, nothing signed with 10 MHz issued, nothing signed with 10 MHz stuck). $46 after tax, $50 before. It also prints the Hold rule (Hold at $57, the top of the after-tax range) and the payoff from $115.06: -60% probability-weighted, -72% in the worst state, +30% after tax and +59% before on a Grain-priced sale.
 
+county_readiness.py writes results/county_readiness.csv: every county's 900 MHz status (Anterix 3x3 with no utility, utility 3x3, no third-party station on the downlink on file, third parties under 0.5 MHz, third parties 0.5 MHz or more) and its distance to Class I mainline. It checks management's "40% of counties cleared for 10 MHz": 89% of counties are licensed or have no third-party downlink station on file, which is an upper bound, so the claim fits FCC records by county count. By people it's 56%, and 63 of the 100 most populous counties still have third-party stations. The map in the post is drawn from this file.
+
+options_oi.py prints call open interest by expiry from Nasdaq's 4 Dec 2026 chain. At $120-135 it's about 175k shares, 0.9% of shares outstanding, too small to have driven the late-November move.
+
+fy26_income.py shows where FY26's $90.6m net income came from: $6.5m of revenue against $52.7m of operating costs, a $105.4m non-cash gain on exchanging narrowband for broadband licenses and a $34.8m gain on license sales. From 1 January 2026 new spectrum sales are booked as revenue and cost of sales rather than as a gain.
+
+calculator.html is the "set your own odds" calculator: open it in a browser, move the three sale-odds steps, the sale price, years to cash, tax, access weight and no-deal value, and it shows fair value and the odds the share price needs. Same formulas as valuation.py.
+
 rate_sensitivity.py reruns the valuation at a 12% and 15% cost of equity: fair value $37 and $34, ranges $29-54 and $26-49.
 
 floor_implied.py is the earlier version of the options cross-check, with a fitted curve. It turns the 4 Dec 2026 option prices into a risk-neutral distribution for May and December 2027, prints the chance of finishing above $150 and the average price below and above it, and compares that with my value of the no-sale outcomes and with what $115.06 implies for them. Risk-neutral, wide spreads, a quadratic smile: a cross-check, not a measurement.
@@ -171,5 +179,7 @@ Prices are closes as of 4 Dec 2026.
 ## Corrections
 
 6 Dec 2026. model.py used to print an earlier five-state tree (a $49 fair value, a $56 twelve-month target and an untaxed sale at $1.72) every time valuation.py imported it, so results/valuation.txt carried numbers that didn't match the post. The tree is gone, model.py only builds the no deal and access cases, and results/ is rerun. The post's 15% growth case for the no deal value is $53, not $55 as an earlier draft said.
+
+6 Dec 2026. The management scorecard earlier marked the "40% of counties cleared" claim as "can't verify" against 3x3 licenses in 13.7% of counties. That compared two different things. county_readiness.py does the right comparison and the claim fits FCC records by county count; the row is corrected. results/catalysts.csv also called the call open interest "heavy"; options_oi.py shows it's small, and the line is corrected.
 
 6 Dec 2026, later the same day. I cut the access weight to 20% from 35%. SpaceX has bought spectrum both times (EchoStar, Grain), and the only access deal, AST SpaceMobile's with Ligado, came from a seller in Chapter 11. Fair value moved to $40 from $43, the range to $31-57 from $34-60, the 12-month target to $46 from $48, and the what-changes table down by about $3 a row. The spreadsheet is updated to match.
