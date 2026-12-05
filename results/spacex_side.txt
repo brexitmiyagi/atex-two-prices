@@ -1,0 +1,5 @@
+EchoStar AWS-4/H-Block/AWS-3, $19.6bn for up to 65 MHz: $0.91/MHz-POP (mid-band, disclosed in the 10-Q)
+Grain 800 MHz, reported $8bn for 14 MHz: $1.72/MHz-POP (low-band, reported, not filed)
+all 2,905m Anterix MHz-POPs at $0.86: $2.5bn = 0.8 quarters of Starlink consumer revenue, 0.5 quarters of consumer plus E&G
+all 2,905m Anterix MHz-POPs at $1.30: $3.8bn = 1.2 quarters of Starlink consumer revenue, 0.7 quarters of consumer plus E&G
+all 2,905m Anterix MHz-POPs at $1.72: $5.0bn = 1.6 quarters of Starlink consumer revenue, 1.0 quarters of consumer plus E&G

@@ -1,0 +1,7 @@
+2026-12-18: ATM vol 92% (T=0.04y)
+2027-01-15: ATM vol 84% (T=0.12y), forward vol from previous expiry 80%
+2027-02-19: ATM vol 84% (T=0.21y), forward vol from previous expiry 84%
+2027-03-19: ATM vol 83% (T=0.29y), forward vol from previous expiry 78%
+2027-04-16: ATM vol 80% (T=0.36y), forward vol from previous expiry 72%
+2027-05-21: ATM vol 79% (T=0.46y), forward vol from previous expiry 74%
+2027-12-17: ATM vol 76% (T=1.04y), forward vol from previous expiry 73%

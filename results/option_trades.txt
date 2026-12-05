@@ -1,0 +1,4 @@
+Covered call: own at $115.06, sell Feb-27 $130 call for $12.75 (11.1% of the price); upside capped at $130, downside cushioned to $102.31
+Collar: buy May-27 $90 put $10.10, sell May-27 $140 call $16.90 -> net credit $6.80; floor $90, cap $140
+Bear call spread: sell Feb-27 $130 call / buy $150 call -> credit $4.90, max loss $15.10, breakeven $134.90
+Put spread: buy May-27 $100 put / sell $70 put -> cost $11.15, max gain $18.85 below $70

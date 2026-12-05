@@ -1,0 +1,20 @@
+active 900 MHz broadband licenses and leases: 661
+by bandwidth (MHz, both directions): {6: 659, 3: 2}  <- 6 = 3x3, 10 would be 5x5
+counties with a broadband license: 431 of 3144 (13.7%), 55.9m people (16.9% of the US)
+   Anterix, leased to a utility: 228 counties, 22.0m people (6.6%)
+   Anterix, unencumbered: 38 counties, 14.8m people (4.5%)
+   sold to a utility: 165 counties, 19.0m people (5.7%)
+   no broadband license: 2713 counties, 275.6m people (83.1%)
+ten largest counties:
+   Los Angeles County, California: no broadband license
+   Cook County, Illinois: licensed
+   Harris County, Texas: no broadband license
+   Maricopa County, Arizona: no broadband license
+   San Diego County, California: licensed
+   Orange County, California: no broadband license
+   Kings County, New York: no broadband license
+   Miami-Dade County, Florida: no broadband license
+   Dallas County, Texas: licensed
+   Riverside County, California: no broadband license
+people newly covered by year of first license: {'2021': 3.2, '2022': 4.4, '2023': 12.0, '2024': 4.9, '2025': 24.6, '2026': 6.9}
+people with no license: 275.6m; at the record year's pace 11 years; at the 2021-26 average (9.4m a year) 29 years

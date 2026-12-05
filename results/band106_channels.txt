@@ -1,0 +1,2 @@
+LTE band 106 channel bandwidths (1.4/3/5/10/15/20 MHz): ['Yes', 'Yes', '', '', '', '']
+NR n106 channel bandwidths at 15 kHz SCS (5/10/15/... MHz columns, '3' = 3 MHz): ['3']

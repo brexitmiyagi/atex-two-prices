@@ -1,0 +1,27 @@
+Price,USD per MHz-POP
+"Anterix today (enterprise value, gross)",0.72
+"T-Mobile sells to Grain, Aug 2026",0.78
+SpaceX buys EchoStar mid band,0.91
+600 MHz auction average (Treasury reference),0.93
+"Sale price $115.06 needs, net of costs",1.25
+"Utility average, 12 deals (company)",1.4
+"Grain sells to SpaceX, Oct 2026 (reported)",1.72
+
+Item,$ millions
+"Insider open-market sales, 2026",34.9
+...of which outside 10b5-1 plans,32.9
+"Insider purchases, 2026",0.0
+"Company buybacks, Apr to Sep 2026",0.0
+"Buybacks under the 2023 program, three years",23.3
+"Buyback authorisation, renewed Sep 2026",250.0
+
+Odds of a sale on Grain terms,Clearing $0m,Clearing $250m,Clearing $500m
+20%,66,64,62
+25%,73,71,68
+30%,80,77,74
+35%,88,84,81
+40%,95,91,87
+45%,102,98,93
+50%,110,105,100
+58%,121,116,110
+

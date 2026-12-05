@@ -1,0 +1,27 @@
+US counties by how much third-party 900 MHz sits on the downlink:
+   1 already 3x3 licensed: 431 counties, 55.9m people (16.9%)
+   2 no third-party stations on file: 2363 counties, 131.4m people (39.6%)
+   3 third parties hold under 0.5 MHz of the 5 MHz downlink: 319 counties, 94.9m people (28.6%)
+   4 third parties hold 0.5 MHz or more: 31 counties, 49.4m people (14.9%)
+ten largest counties:
+   Los Angeles County, California: no broadband license, 17 third-party licensees holding 1.18 MHz of 5
+   Cook County, Illinois: 3x3 licensed, 4 third-party licensees holding 0.30 MHz of 5
+   Harris County, Texas: no broadband license, 12 third-party licensees holding 1.50 MHz of 5
+   Maricopa County, Arizona: no broadband license, 9 third-party licensees holding 0.95 MHz of 5
+   San Diego County, California: 3x3 licensed, 5 third-party licensees holding 0.50 MHz of 5
+   Orange County, California: no broadband license, 5 third-party licensees holding 0.17 MHz of 5
+   Kings County, New York: no broadband license, 1 third-party licensees holding 0.06 MHz of 5
+   Miami-Dade County, Florida: no broadband license, 10 third-party licensees holding 2.34 MHz of 5
+   Dallas County, Texas: 3x3 licensed, 3 third-party licensees holding 0.19 MHz of 5
+   Riverside County, California: no broadband license, 6 third-party licensees holding 0.64 MHz of 5
+years to clean 10 MHz for 25/50/75/90% of people at the record 2025 pace: {0.25: 3.4, 0.5: 6.7, 0.75: 10.1, 0.9: 12.1}
+years to clean 10 MHz for 25/50/75/90% of people at the 2021-26 average pace: {0.25: 8.8, 0.5: 17.6, 0.75: 26.5, 0.9: 31.7}
+
+US x 10 MHz = 3,315m MHz-POPs; less sold-to-utility counties 190m and leased counties 220m = 2,905m  (management: ~3,000m)
+   0 Anterix 3x3, no utility: 148m MHz-POPs (5%)
+   2 no third-party stations on file: 1,314m MHz-POPs (45%)
+   3 third parties hold under 0.5 MHz of the 5 MHz downlink: 949m MHz-POPs (33%)
+   4 third parties hold 0.5 MHz or more: 494m MHz-POPs (17%)
+if the railroads' ribbon keeps 30% of it at 6 MHz: 2,556m MHz-POPs
+if the railroads' ribbon keeps 50% of it at 6 MHz: 2,324m MHz-POPs
+if the railroads' ribbon keeps 70% of it at 6 MHz: 2,091m MHz-POPs

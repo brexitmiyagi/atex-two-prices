@@ -1,0 +1,8 @@
+FY22: spent $26.4m, licensed 23m MHz-POPs, $1.14 per MHz-POP
+FY23: spent $25.0m, licensed 46m MHz-POPs, $0.55 per MHz-POP
+FY24: spent $17.0m, licensed 51m MHz-POPs, $0.33 per MHz-POP
+FY25: spent $18.1m, licensed 33m MHz-POPs, $0.54 per MHz-POP
+FY26: spent $27.2m, licensed 162m MHz-POPs, $0.17 per MHz-POP
+FY22-FY26 total: $113.7m over 315m MHz-POPs = $0.36 per MHz-POP
+FY27 so far (to Nov 2026 file): licensed 20m MHz-POPs; H1 spend $12.087m
+contract value signed by year ($m): {'2020': 47.7, '2021': 80.2, '2022': 80.0, '2023': 64.5, '2024': 102.5, '2025': 13.5, '2026': 24.7}

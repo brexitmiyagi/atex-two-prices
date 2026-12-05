@@ -1,0 +1,6 @@
+data ends 2026-12-04
+2026-06-11 Q4 FY26 results: before 64.78, 1-week peak 83.01 (+28%); +30d 100.96 (+22% vs peak, +56% vs before); +90d 83.93 (+1% vs peak, +30% vs before)
+2026-08-11 SpaceX 10 Aug FCC letter on 5x5 build-out, Anterix statement, Q1 FY27 results: before 92.79, 1-week peak 92.94 (+0%); +30d 82.79 (-11% vs peak, -11% vs before); +90d 80.78 (-13% vs peak, -13% vs before)
+2026-08-21 Bloomberg: SpaceX and AST seeking spectrum: before 85.31, 1-week peak 94.67 (+11%); +30d 76.99 (-19% vs peak, -10% vs before); +90d 76.27 (-19% vs peak, -11% vs before)
+2026-10-09 SpaceX-Grain 800 MHz deal reported: before 76.44, 1-week peak 84.96 (+11%); +30d 74.36 (-12% vs peak, -3% vs before); +90d n/a (not yet)
+2026-11-26 Late-November SpaceX-Anterix reports: before 75.67, 1-week peak 111.04 (+47%); +30d n/a (not yet); +90d n/a (not yet)

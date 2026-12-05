@@ -1,0 +1,8 @@
+Xcel Energy (lease, 20y): 126 counties, 64.3m MHz-POPs, $80.0m -> $1.25
+Oncor (sale): 95 counties, 64.9m MHz-POPs, $102.5m -> $1.58
+Evergy (lease): 81 counties, 24.2m MHz-POPs, $30.2m -> $1.25
+Ameren (lease, 30y): 17 counties, 21.5m MHz-POPs, $47.7m -> $2.22
+TECO (lease): 4 counties, 22.2m MHz-POPs, $34.5m -> $1.55
+SDG&E (sale, 2 of 3 counties delivered): 2 counties, 20.9m MHz-POPs, $50.0m -> $2.40
+LCRA (sale, first agreement): 65 counties, 27.3m MHz-POPs, $30.0m -> $1.10
+weighted average $1.53 per MHz-POP (company says ~$1.40)

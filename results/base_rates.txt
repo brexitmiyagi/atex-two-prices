@@ -1,0 +1,11 @@
+EchoStar           agreed sale                                   SpaceX            0.91  pushed by: FCC investigation into EchoStar's build-out and spectrum use (closed after the sales; Bloomberg 8 Sep 2025)
+Grain Management   agreed sale                                   SpaceX            1.72  pushed by: FCC-ordered competitive solicitation for a satellite partner (DA 26-653)
+Ligado             access deal (not a sale)                      AST SpaceMobile   0.11  pushed by: Chapter 11 bankruptcy
+Bluewater Wireless agreed sale to a carrier                      T-Mobile             -  pushed by: July 2028 FCC build-out deadline on unbuilt licenses
+Comcast            no deal; leased to T-Mobile with an option Comcast can walk from -                    -  pushed by: nothing
+NextNav            no deal                                       -                    -  pushed by: nothing
+Anterix            no deal                                       -                    -  pushed by: nothing
+
+excluding Anterix: 2 of 6 agreed a sale to a satellite buyer (33%)
+with a regulatory or legal push: 2 of 4 agreed a satellite sale; 4 of 4 did some deal
+with no push: 0 of 2 agreed a new sale or access deal in the period

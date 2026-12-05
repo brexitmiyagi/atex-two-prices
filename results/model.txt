@@ -1,0 +1,21 @@
+NO DEAL base ($76m/yr of contracts, x10/6 from year 3 when 10 MHz deals start, no other growth; $1.53; cost $0.36): $23/share, inventory gone in 36 years
+   without the 10 MHz step-up: $9
+   2025-26 pace only ($19m/yr): $-8   |   15% growth: $53   |   cost $0.48 instead: $19
+   growth 0%: $1.25->$20  $1.53->$23  $1.80->$24
+   growth 5%: $1.25->$31  $1.53->$36  $1.80->$40
+   growth 15%: $1.25->$43  $1.53->$53  $1.80->$61
+ACCESS at 1.0x the L-band price ($0.11): $33/share
+ACCESS at 1.9x the L-band price ($0.21): $42/share
+ACCESS at 3.0x the L-band price ($0.33): $53/share
+SALE at $1.72: $153 with 3 years to cash, $167 with 2
+FAIR VALUE TODAY {'sale': 0.15, 'access': 0.35, 'none': 0.5}: $49
+   10%  sale signed (cash ~2 years out): $167
+   20%  access deal signed: $46
+   25%  nothing signed, 10 MHz window open, FCC lets satellites count: $55
+   25%  nothing signed, window open, FCC keeps terrestrial build-out: $39
+   20%  nothing signed, window still shut: $33
+12-MONTH PRICE TARGET (expected value in Dec 2027): $56
+check: options' 23% on a sale, everything else valued as access: $67
+price needs, sale vs no deal only: 71%
+SALE if half the band stays at 6 MHz because of the railroad ribbon: $121
+no deal with the 10-K exchange cost basis ($0.21/MHz-POP) instead of $0.36: $27

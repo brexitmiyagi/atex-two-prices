@@ -1,0 +1,11 @@
+year: broadband county licenses granted (people covered, m) | third-party cancellations | assignments into Anterix | (third-party modifications)
+2019:    0 (  0.0m) |   9 |  12 | (29)
+2020:    0 (  0.0m) |  23 |  78 | (80)
+2021:   12 (  3.2m) |  75 |  62 | (217)
+2022:   79 (  4.4m) |  21 |  58 | (365)
+2023:   38 ( 12.0m) |   8 |  57 | (142)
+2024:   24 (  4.9m) |  27 |  58 | (148)
+2025:  220 ( 24.6m) |   6 |  26 | (113)
+2026:   58 (  6.9m) |   3 |  24 | (66)
+total 431 counties, 55.9m people
+2026 runs to the 29 Nov 2026 ULS weekly file.

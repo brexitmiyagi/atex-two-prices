@@ -1,0 +1,17 @@
+gross $5,172m at $1.72; Treasury payments up to $781m; clearing $250m; 2 years at 10%
+deal value $3,530m = $173 a share on 20.41m diluted shares; no-deal $36
+odds of the deal the $115.06 price needs: 58%
+   at 25%: $71
+   at 30%: $77
+   at 35%: $84
+   at 40%: $91
+   at 45%: $98
+   clearing $0m: deal $183, needed odds 54%
+   clearing $250m: deal $173, needed odds 58%
+   clearing $500m: deal $163, needed odds 62%
+at the T-Mobile/Grain price $0.78: $58 a share
+sale price that justifies $115.06 with certainty: $1.25 per MHz-POP (+61% vs T-Mobile/Grain)
+SpaceX/EchoStar mid-band: $0.91 per MHz-POP
+cash arrives in 2 years: deal $173, odds $115.06 needs 58%
+cash arrives in 3 years: deal $158, odds $115.06 needs 65%
+cash arrives in 4 years: deal $144, odds $115.06 needs 73%

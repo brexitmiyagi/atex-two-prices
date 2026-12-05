@@ -1,0 +1,6 @@
+CONUS counties within 70 miles of Class I mainline: 3040 of 3108; people 324.2m of 325.7m (99.5%)
+Anterix's unsold, unleased inventory under the ribbon swath: 2,833m of 2,905m MHz-POPs (98%)
+   sensitivity, within 35 miles: 95%
+   sensitivity, within 50 miles: 97%
+   sensitivity, within 100 miles: 98%
+inventory if the swath stays at 6 MHz: 1,772m MHz-POPs

@@ -1,0 +1,13 @@
+Anterix 900 MHz downlink (937.5) vs Grain 800 MHz downlink (865.5): 0.7 dB worse
+Anterix 900 MHz vs EchoStar AWS-4 downlink (~2190 MHz): 7.4 dB better
+Comcast 600 MHz downlink (~619.5) vs Anterix 900: 3.6 dB better than Anterix
+Low-band downlink SpaceX has with Grain: 7 MHz; adding Anterix 5 MHz = +71%; adding Comcast 5 MHz = +71%; NextNav 10 MHz = +143%
+Share of SpaceX's owned downlink MHz Anterix would add: 11% (on ~47 MHz of downlink across Grain + EchoStar)
+
+The alternatives SpaceX itself named or analysts named, scored on what made Grain worth $1.72:
+   800 MHz ESMR (817-824/862-869) (Grain -> SpaceX): 7 MHz down, phones: LTE 26 / 5G n26 on both iPhone 18 Pro models; nationwide set already licensed; FCC Grain order DA 26-653 allows satellite build-out; transfer under review WT 26-313 -> 4/4
+   600 MHz (617-622/663-668 blocks) (Comcast (leased to T-Mobile with an out for a better offer)): 5 MHz down, phones: LTE 71 / 5G n71 on both iPhone 18 Pro models; 59 PEA licenses (FCC ULS); existing flexible-use rules -> 3/4
+   Lower 900 MHz (902-928) (NextNav): 10 MHz down, phones: none; single nationwide configuration proposed; needs FCC rulemaking (petition pending) -> 2/4
+   900 MHz (896-901/935-940) (Anterix): 5 MHz down, phones: LTE 106 on iPhone 18 Pro only; no n106; about 3000 county licenses; 5x5 rules await OMB; 5x5 order in force but application and build-out rules await OMB -> 2/4
+   1675-1680 MHz (federal sharing (rulemaking)): 5 MHz down, phones: none; not yet licensed; FCC rulemaking WT 19-116 -> 0/4
+ranking: ['Grain -> SpaceX', 'Comcast (leased to T-Mobile with an out for a better offer)', 'NextNav', 'Anterix', 'federal sharing (rulemaking)']

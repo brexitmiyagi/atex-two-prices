@@ -1,0 +1,4 @@
+AST-Ligado: $671m upfront incl. warrants + $80m/yr minimum, 40 MHz x US pop = 13.3bn MHz-POPs
+   upfront $0.051/MHz-POP, annual $0.0060/MHz-POP, all-in PV $0.11/MHz-POP
+   low-band premium from SpaceX's own two deals: 1.90x -> access at $0.21/MHz-POP
+   on Anterix's 3.0bn MHz-POPs: $631m vs $5172m at Grain's sale price

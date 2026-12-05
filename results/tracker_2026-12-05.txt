@@ -1,0 +1,41 @@
+ATEX tracker, run 2026-12-05 for changes since 2026-11-25
+
+1. FCC dockets since 2026-11-25
+   24-99: 0 new filing(s)
+   26-313: 6 new filing(s)
+      2026-12-02  COMMENT                 AT&T
+      2026-12-02  PETITION                Frequency Forward, Ukrainian Congress Committee of America, 
+      2026-12-02  OPPOSITION              William G Malone
+      2026-12-02  COMMENT                 Kimberly D. Bailey, M.MSc.
+      2026-12-01  COMMENT                 SignalLink Protocol LLC
+      2026-11-30  COMMENT                 R. Neil Johnston MD
+   26-281: 1 new filing(s)
+      2026-12-04  NOTICE OF EXPARTE       CTIA
+
+2. Federal Register since 2026-11-25
+   0 document(s)
+
+3. SEC filings since 2026-11-25
+      2026-12-02  4               https://www.sec.gov/Archives/edgar/data/1304492/000157152126000004/xslF345X06/wk-form4_1796248714.xml
+   1 filing(s)
+
+4. 3GPP band 106 documents (latest radio working group and plenary lists)
+      TSGR4_121  R4-2630142  approved  TP to TR 38.754: band n106 5 MHz CBW
+      TSGR4_121  R4-2630143  endorsed  Introduction of 5 MHz channel bandwidth, NS_73 and A-MPR for band n106
+      TSGR4_121  R4-2630144  endorsed  Introduction of 5 MHz channel bandwidth for band n106
+      TSGR4_121  R4-2630145  revised  (NR_900MHz_US-Core) Correction of the applicable NREF for 3 MHz channel bandwidt
+      TSGR4_121  R4-2630146  revised  (NR_900MHz_US-Core) Correction of the applicable NREF for 3 MHz channel bandwidt
+      TSGR4_121  R4-2630147  revised  (NR_900MHz_US-Core) Correction of the applicable NREF for 3 MHz channel bandwidt
+      TSGR4_121  R4-2630148  revised  (NR_900MHz_US-Core) Correction of the applicable NREF for 3 MHz channel bandwidt
+      TSGR4_121  R4-2630149  agreed  (NR_900MHz_US-Core) Correction of the applicable NREF for 3 MHz channel bandwidt
+      TSGR4_121  R4-2630150  revised  (NR_900MHz_US-Core) Correction of the applicable NREF for 3 MHz channel bandwidt
+      TSGR4_121  R4-2632195  agreed  (NR_900MHz_US-Core) Correction of the applicable NREF for 3 MHz channel bandwidt
+      TSGR4_121  R4-2632196  agreed  (NR_900MHz_US-Core) Correction of the applicable NREF for 3 MHz channel bandwidt
+      TSGR4_121  R4-2632213  withdrawn  (NR_900MHz_US-Core) Correction of the applicable NREF for 3 MHz channel bandwidt
+      TSGR4_121  R4-2632214  withdrawn  (NR_900MHz_US-Core) Correction of the applicable NREF for 3 MHz channel bandwidt
+      TSGR4_121  R4-2632219  agreed  (NR_900MHz_US-Core) Correction of the applicable NREF for 3 MHz channel bandwidt
+      TSGR4_121  R4-2632220  agreed  (NR_900MHz_US-Core) Correction of the applicable NREF for 3 MHz channel bandwidt
+      TSGR4_121  R4-2632221  withdrawn  (NR_900MHz_US-Core) Correction of the applicable NREF for 3 MHz channel bandwidt
+      TSGR4_121  R4-2632222  agreed  (NR_900MHz_US-Core) Correction of the applicable NREF for 3 MHz channel bandwidt
+   TSGR4_121: 17 band 106 document(s)
+   TSGR_114: 0 band 106 document(s)

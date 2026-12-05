@@ -1,0 +1,3 @@
+FY25: 10-K says 67 counties, FCC file shows 67; 33.3m MHz-POPs; booked $27.0m = $0.81/MHz-POP; relinquished narrowband carried at $0.13/MHz-POP
+FY26: 10-K says 219 counties, FCC file shows 219; 161.9m MHz-POPs; booked $139.6m = $0.86/MHz-POP; relinquished narrowband carried at $0.21/MHz-POP
+for comparison: EV/MHz-POP today $0.72; Grain to SpaceX $1.72
