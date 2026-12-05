@@ -1,0 +1,55 @@
+key,value,unit,source
+price_2026_12_04,115.06,usd,Seeking Alpha price history (close 4 Dec 2026)
+price_2026_11_25,75.67,usd,Seeking Alpha price history (close 25 Nov 2026)
+price_2025_12_31,21.83,usd,Seeking Alpha price history (last close of December 2025)
+shares_outstanding,19663183,shares,ATEX 10-Q Q2 FY27 balance sheet (30 Sep 2026)
+dilutive_securities,744077,shares,ATEX 10-Q Q2 FY27 EPS note (options and RSUs excluded as anti-dilutive)
+cash,107.467,usd_m,ATEX 10-Q Q2 FY27 balance sheet
+debt,0,usd_m,ATEX Q2 FY27 press release (no debt)
+mhzpop_available,3000,m_mhzpop,ATEX Q2 FY27 call (Guttman-McCabe: about 3 billion megahertz POPs available to monetize)
+us_pop_2020,331.449281,m,Census 2020 apportionment Table 2
+fcc_inventory_share,0.28,share,ATEX FY26 10-K (FCC holds over 28% of 900 MHz narrowband spectrum in inventory)
+anti_windfall_cap,0.93,usd_per_mhzpop,ATEX FY26 10-K (average cost lower than the $0.93 per MHzPop 600 MHz auction average)
+tmus_grain_total,3600,usd_m,T-Mobile 10-Q Q3 2026 (cash $2.9bn plus 600 MHz licenses valued at $690m; closed 10 Aug 2026)
+tmus_grain_cash,2900,usd_m,T-Mobile 10-Q Q3 2026
+tmus_grain_600mhz,690,usd_m,T-Mobile 10-Q Q3 2026
+tmus_tax_on_sale,850,usd_m,T-Mobile 10-Q Q3 2026 (expected cash income taxes)
+spacex_grain_reported,8000,usd_m,Reported by WSJ via RCR Wireless 9 Oct 2026; ATEX CFO on Q2 call (reported $8 billion)
+grain_mhz,14,mhz,RCR Wireless (up to 14 MHz in the 800 MHz band)
+spacex_marketcap,1792836,usd_m,Seeking Alpha metrics 5 Dec 2026
+nextnav_tev,1544,usd_m,Seeking Alpha metrics 5 Dec 2026
+utility_avg_price,1.40,usd_per_mhzpop,ATEX CFO on Q1 FY27 call 12 Aug 2026 (executed utility deals averaged approximately $1.40 across 12 deals)
+h1_opex,26.616,usd_m,ATEX Q2 FY27 press release (six months)
+h1_stock_comp,7.347,usd_m,ATEX Q2 FY27 press release
+h1_da,0.197,usd_m,ATEX Q2 FY27 press release
+h1_clearing,12.087,usd_m,ATEX Q2 FY27 press release (purchases of intangible assets and related costs)
+buyback_authorised,250,usd_m,ATEX 8-K 18 Sep 2026
+buyback_used_q2,0,usd_m,ATEX Q2 FY27 press release
+scs_existing_mhz,344,mhz,FCC 26-71 NPRM para 3
+scs_additional_mhz,482,mhz,FCC 26-71 NPRM para 3 (up to)
+buyback_2023_program_used,23.3,usd_m,ATEX 10-Q Q2 FY27 (total repurchased under the 2023 program)
+buyback_fy26_avg_price,22.94,usd,ATEX FY26 10-K
+buyback_fy25_avg_price,33.71,usd,ATEX FY26 10-K
+option_exercise_proceeds_h1,23.161,usd_m,ATEX 10-Q Q2 FY27 cash flow statement
+spacex_echostar_total,19600,usd_m,SpaceX 10-Q Q3 2026 (AWS-4 H-Block and up to 15 MHz AWS-3)
+spacex_echostar_mhz,65,mhz,SpaceX 10-Q Q3 2026 (50 MHz plus up to 15 MHz)
+tmus_upside_share,0.5,share,T-Mobile 10-Q Q3 2026 (50% of Grain's future proceeds above invested capital expenses and a specified return)
+short_interest_pct_float,12.5,pct,Seeking Alpha metrics 5 Dec 2026
+counties_cleared_10mhz,0.40,share,ATEX Q1 FY27 call (40% of counties already cleared in the 10 MHz configuration)
+contracted_cash_remaining,33.1,usd_m,ATEX 10-Q Q2 FY27 (payments remaining: CPS 6.5 TNMP 1.6 NWE 7.6 Benton 0.6 SDG&E 3.1 LCRA 0.7 LCRA exp 6.5 Ameren 2.5 Xcel 4.0)
+rpo,195.8,usd_m,ATEX 10-Q Q2 FY27 (remaining performance obligations)
+deferred_revenue,173.3,usd_m,ATEX 10-Q Q2 FY27 (current 14.3 + noncurrent 159.0)
+ligado_upfront,550.0,usd_m,AST SpaceMobile 10-Q Q3 2026 note 13
+ligado_warrants_fv,121.2,usd_m,AST SpaceMobile 10-Q Q3 2026 note 13 (grant date fair value of penny warrants)
+ligado_annual_min,80.0,usd_m,AST SpaceMobile 10-Q Q3 2026 note 13 (at least $80.0 million annually plus revenue share)
+ligado_mhz,40,mhz,AST SpaceMobile 10-Q Q3 2026 note 13 (up to 40 MHz of L-band)
+consensus_rev_fy27,20.37,usd_m,Seeking Alpha consensus (3 analysts) 5 Dec 2026
+consensus_rev_fy28,15.17,usd_m,Seeking Alpha consensus (3 analysts) 5 Dec 2026
+consensus_eps_fy27,-0.70,usd,Seeking Alpha consensus 5 Dec 2026
+consensus_eps_fy28,-1.37,usd,Seeking Alpha consensus 5 Dec 2026
+clearstreet_pt,161,usd,Clear Street initiation July 2026 per Fierce Network
+deliverable_inventory,2905,m_mhzpop,inventory_rebuild.py (US x 10 MHz less counties sold or leased to utilities; FCC ULS + Census)
+federal_nol,194.2,usd_m,ATEX FY26 10-K income taxes note (federal NOL carryforwards at 31 Mar 2026; usable against 80% of taxable income; may be limited by Section 382)
+intangibles_book,317.823,usd_m,ATEX 10-Q Q2 FY27 (indefinite-lived intangible assets at 30 Sep 2026; SEC XBRL)
+dtl_intangibles,22.263,usd_m,ATEX FY26 10-K (deferred tax liability on indefinite-lived intangible assets at 31 Mar 2026)
+tax_rate,0.21,share,US federal corporate rate (state tax ignored)

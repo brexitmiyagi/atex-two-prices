@@ -1,0 +1,13 @@
+customer,type,date,total_usd_m
+Ameren,lease,2020-12,47.7
+Evergy,lease,2021-09,30.2
+Xcel Energy,lease,2022-10,80.0
+TECO,lease,2023-11,34.5
+SDG&E,sale,2021-02,50.0
+LCRA,sale,2023-04,30.0
+LCRA expansion,sale,2025-01,13.5
+CPS Energy,sale,2026-01,13.0
+TNMP,sale,2026-03,3.2
+NorthWestern Energy,sale,2026-03,7.7
+Benton PUD,sale,2026-04,0.8
+Oncor,sale,2024-06,102.5

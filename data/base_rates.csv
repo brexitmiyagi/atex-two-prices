@@ -1,0 +1,8 @@
+holder,spectrum,linked_buyer,outcome,buyer,date_agreed,price_per_mhzpop,forcing_event,source
+EchoStar,AWS-4 / H-Block / AWS-3,SpaceX,agreed sale,SpaceX,2025-09-07,0.91,FCC investigation into EchoStar's build-out and spectrum use (closed after the sales; Bloomberg 8 Sep 2025),SpaceX 10-Q Q3 2026 https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm
+Grain Management,800 MHz (14 MHz),SpaceX and AST SpaceMobile (Bloomberg Aug 2026),agreed sale,SpaceX,2026-10-08,1.72,FCC-ordered competitive solicitation for a satellite partner (DA 26-653),RCR Wireless 9 Oct 2026 and DA 26-653
+Ligado,L-band (up to 40 MHz),AST SpaceMobile,access deal (not a sale),AST SpaceMobile,2025-03-22,0.11,Chapter 11 bankruptcy,AST SpaceMobile 10-K and 10-Q Q3 2026
+Bluewater Wireless,600 MHz (58 licenses),SpaceX (New Street named it a bolt-on),agreed sale to a carrier,T-Mobile,2026-11,,July 2028 FCC build-out deadline on unbuilt licenses,Light Reading 18 Nov 2026
+Comcast,600 MHz,SpaceX (New Street named it a bolt-on),no deal; leased to T-Mobile with an option Comcast can walk from,,,,,Light Reading 18 Nov 2026
+NextNav,Lower 900 MHz (12 MHz),SpaceX (Aug 10 2026 FCC letter),no deal,,,,,NextNav 10-Q Q3 2026
+Anterix,900 MHz,SpaceX (Aug 10 2026 FCC letter; press reports),no deal,,,,,Anterix filings

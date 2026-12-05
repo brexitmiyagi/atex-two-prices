@@ -1,0 +1,7 @@
+fiscal_year,period_end,payments_to_acquire_intangibles_usd_m,source
+FY22,2022-03-31,26.358,SEC XBRL companyfacts PaymentsToAcquireIntangibleAssets (FY23 10-K comparative)
+FY23,2023-03-31,25.004,SEC XBRL companyfacts PaymentsToAcquireIntangibleAssets
+FY24,2024-03-31,17.031,SEC XBRL companyfacts PaymentsToAcquireIntangibleAssets
+FY25,2025-03-31,18.095,SEC XBRL companyfacts PaymentsToAcquireIntangibleAssets
+FY26,2026-03-31,27.172,SEC XBRL companyfacts PaymentsToAcquireIntangibleAssets
+H1FY27,2026-09-30,12.087,ATEX 10-Q Q2 FY27 cash flow statement

@@ -1,0 +1,39 @@
+meeting,tdoc,title,source,status,release,spec,tdoc_list_url
+TSGR4_118bis,R4-2603554,Introducing 5 MHz to n106,Nokia,noted,,,https://www.3gpp.org/ftp/tsg_ran/WG4_Radio/TSGR4_118bis/Docs/
+TSGR4_118bis,R4-2604015,Draft CR for TS 38.101-1 to introduce CA_n26-n106,"CATT, Huawei, HiSilicon",revised,Rel-20,38.101-1,https://www.3gpp.org/ftp/tsg_ran/WG4_Radio/TSGR4_118bis/Docs/
+TSGR4_118bis,R4-2604948,Draft CR for TS 38.101-1 to introduce CA_n26-n106,"CATT, Huawei, HiSilicon",postponed,Rel-20,38.101-1,https://www.3gpp.org/ftp/tsg_ran/WG4_Radio/TSGR4_118bis/Docs/
+TSGR4_119,R4-2605664,Co-existence Test Results for NR band n106 with 5 MHz Channel Bandwidth,Anterix,noted,Rel-20,,https://www.3gpp.org/ftp/tsg_ran/WG4_Radio/TSGR4_119/Docs/
+TSGR4_119,R4-2605785,Draft CR for TS 38.101-1 to introduce CA_n26-n106,"CATT, Huawei, HiSilicon",endorsed,Rel-20,38.101-1,https://www.3gpp.org/ftp/tsg_ran/WG4_Radio/TSGR4_119/Docs/
+TSGR4_119,R4-2607057,On 5MHz CBW for n106,Qualcomm Incorporated,noted,,,https://www.3gpp.org/ftp/tsg_ran/WG4_Radio/TSGR4_119/Docs/
+TSGR4_119,R4-2607066,System parameters for NR band n106 with 5 MHz channel bandwidth,Anterix,noted,Rel-20,,https://www.3gpp.org/ftp/tsg_ran/WG4_Radio/TSGR4_119/Docs/
+TSGR4_120,R4-2610207,Proposal to ensure emissions compliance for PC3 in n106,"Qualcomm, Anterix",noted,,,https://www.3gpp.org/ftp/tsg_ran/WG4_Radio/TSGR4_120/Docs/
+TSGR4_120,R4-2610265,Removal of the fixed 3 MHz channel placement restriction for E-UTRA band 106,Anterix,postponed,Rel-19,36.101,https://www.3gpp.org/ftp/tsg_ran/WG4_Radio/TSGR4_120/Docs/
+TSGR4_120,R4-2610266,Removal of the fixed 3 MHz channel placement restriction for E-UTRA band 106,Anterix,postponed,Rel-18,36.104,https://www.3gpp.org/ftp/tsg_ran/WG4_Radio/TSGR4_120/Docs/
+TSGR4_120,R4-2610267,Removal of the fixed 3 MHz channel placement restriction for E-UTRA band 106,"Anterix, Ericsson",postponed,Rel-19,36.104,https://www.3gpp.org/ftp/tsg_ran/WG4_Radio/TSGR4_120/Docs/
+TSGR4_120,R4-2610546,TP for TR 38.754 on addition of 5 MHz CBW to n106,Anterix,noted,Rel-20,38.754,https://www.3gpp.org/ftp/tsg_ran/WG4_Radio/TSGR4_120/Docs/
+TSGR4_120,R4-2612194,5MHz PC3 A-MPR measurements for n106,Skyworks Solutions Inc.,noted,Rel-20,38.101-1,https://www.3gpp.org/ftp/tsg_ran/WG4_Radio/TSGR4_120/Docs/
+TSGR4_120,R4-2612227,Removal of the fixed 3 MHz channel placement restriction for E-UTRA band 106,Anterix,postponed,Rel-20,36.101,https://www.3gpp.org/ftp/tsg_ran/WG4_Radio/TSGR4_120/Docs/
+TSGR4_120bis,R4-2620730,On A-MPR for band n106 5 MHz CBW (PC3),"Anterix, Qualcomm",noted,Rel-20,,https://www.3gpp.org/ftp/tsg_ran/WG4_Radio/TSGR4_120bis/Docs/
+TSGR4_120bis,R4-2620731,TP to TR 38.754: band n106 5 MHz CBW,"Anterix, Nokia",noted,Rel-20,38.754,https://www.3gpp.org/ftp/tsg_ran/WG4_Radio/TSGR4_120bis/Docs/
+TSGR4_120bis,R4-2620733,"Introduction of 5 MHz channel bandwidth, NS_xx and A-MPR for band n106","Anterix, Nokia",revised,Rel-20,38.101-1,https://www.3gpp.org/ftp/tsg_ran/WG4_Radio/TSGR4_120bis/Docs/
+TSGR4_120bis,R4-2620734,Introduction of 5 MHz channel bandwidth for band n106,Anterix,endorsed,Rel-20,38.104,https://www.3gpp.org/ftp/tsg_ran/WG4_Radio/TSGR4_120bis/Docs/
+TSGR4_120bis,R4-2620756,On n106 power back-off,Apple,noted,Rel-20,,https://www.3gpp.org/ftp/tsg_ran/WG4_Radio/TSGR4_120bis/Docs/
+TSGR4_120bis,R4-2621556,Band n106 PC3 A-MPR for 5MHz CBW,Skyworks Solutions Inc.,noted,Rel-20,38.101-1,https://www.3gpp.org/ftp/tsg_ran/WG4_Radio/TSGR4_120bis/Docs/
+TSGR4_120bis,R4-2622073,"Introduction of 5 MHz channel bandwidth, NS_xx and A-MPR for band n106","Anterix, Nokia",endorsed,Rel-20,38.101-1,https://www.3gpp.org/ftp/tsg_ran/WG4_Radio/TSGR4_120bis/Docs/
+TSGR4_121,R4-2630142,TP to TR 38.754: band n106 5 MHz CBW,"Anterix, Nokia, Qualcomm Inc., Apple, Skyworks Solutions, Inc.",approved,Rel-20,38.754,https://www.3gpp.org/ftp/tsg_ran/WG4_Radio/TSGR4_121/Docs/
+TSGR4_121,R4-2630143,"Introduction of 5 MHz channel bandwidth, NS_73 and A-MPR for band n106","Anterix, Nokia, Qualcomm Inc., Apple, Skyworks Solutions, Inc.",endorsed,Rel-20,38.101-1,https://www.3gpp.org/ftp/tsg_ran/WG4_Radio/TSGR4_121/Docs/
+TSGR4_121,R4-2630144,Introduction of 5 MHz channel bandwidth for band n106,Anterix,endorsed,Rel-20,38.104,https://www.3gpp.org/ftp/tsg_ran/WG4_Radio/TSGR4_121/Docs/
+TSGR4_121,R4-2630145,(NR_900MHz_US-Core) Correction of the applicable NREF for 3 MHz channel bandwidth in band n106,Anterix,revised,Rel-18,38.101-1,https://www.3gpp.org/ftp/tsg_ran/WG4_Radio/TSGR4_121/Docs/
+TSGR4_121,R4-2630146,(NR_900MHz_US-Core) Correction of the applicable NREF for 3 MHz channel bandwidth in band n106,Anterix,revised,Rel-19,38.101-1,https://www.3gpp.org/ftp/tsg_ran/WG4_Radio/TSGR4_121/Docs/
+TSGR4_121,R4-2630147,(NR_900MHz_US-Core) Correction of the applicable NREF for 3 MHz channel bandwidth in band n106,Anterix,revised,Rel-20,38.101-1,https://www.3gpp.org/ftp/tsg_ran/WG4_Radio/TSGR4_121/Docs/
+TSGR4_121,R4-2630148,(NR_900MHz_US-Core) Correction of the applicable NREF for 3 MHz channel bandwidth in band n106,Anterix,revised,Rel-18,38.104,https://www.3gpp.org/ftp/tsg_ran/WG4_Radio/TSGR4_121/Docs/
+TSGR4_121,R4-2630149,(NR_900MHz_US-Core) Correction of the applicable NREF for 3 MHz channel bandwidth in band n106,Anterix,agreed,Rel-19,38.104,https://www.3gpp.org/ftp/tsg_ran/WG4_Radio/TSGR4_121/Docs/
+TSGR4_121,R4-2630150,(NR_900MHz_US-Core) Correction of the applicable NREF for 3 MHz channel bandwidth in band n106,Anterix,revised,Rel-20,38.104,https://www.3gpp.org/ftp/tsg_ran/WG4_Radio/TSGR4_121/Docs/
+TSGR4_121,R4-2632195,(NR_900MHz_US-Core) Correction of the applicable NREF for 3 MHz channel bandwidth in band n106,Anterix,agreed,Rel-18,38.101-1,https://www.3gpp.org/ftp/tsg_ran/WG4_Radio/TSGR4_121/Docs/
+TSGR4_121,R4-2632196,(NR_900MHz_US-Core) Correction of the applicable NREF for 3 MHz channel bandwidth in band n106,Anterix,agreed,Rel-18,38.104,https://www.3gpp.org/ftp/tsg_ran/WG4_Radio/TSGR4_121/Docs/
+TSGR4_121,R4-2632213,(NR_900MHz_US-Core) Correction of the applicable NREF for 3 MHz channel bandwidth in band n106,Anterix,withdrawn,Rel-18,38.101-1,https://www.3gpp.org/ftp/tsg_ran/WG4_Radio/TSGR4_121/Docs/
+TSGR4_121,R4-2632214,(NR_900MHz_US-Core) Correction of the applicable NREF for 3 MHz channel bandwidth in band n106,Anterix,withdrawn,Rel-18,38.104,https://www.3gpp.org/ftp/tsg_ran/WG4_Radio/TSGR4_121/Docs/
+TSGR4_121,R4-2632219,(NR_900MHz_US-Core) Correction of the applicable NREF for 3 MHz channel bandwidth in band n106,Anterix,agreed,Rel-19,38.101-1,https://www.3gpp.org/ftp/tsg_ran/WG4_Radio/TSGR4_121/Docs/
+TSGR4_121,R4-2632220,(NR_900MHz_US-Core) Correction of the applicable NREF for 3 MHz channel bandwidth in band n106,Anterix,agreed,Rel-20,38.101-1,https://www.3gpp.org/ftp/tsg_ran/WG4_Radio/TSGR4_121/Docs/
+TSGR4_121,R4-2632221,(NR_900MHz_US-Core) Correction of the applicable NREF for 3 MHz channel bandwidth in band n106,Anterix,withdrawn,Rel-19,38.104,https://www.3gpp.org/ftp/tsg_ran/WG4_Radio/TSGR4_121/Docs/
+TSGR4_121,R4-2632222,(NR_900MHz_US-Core) Correction of the applicable NREF for 3 MHz channel bandwidth in band n106,Anterix,agreed,Rel-20,38.104,https://www.3gpp.org/ftp/tsg_ran/WG4_Radio/TSGR4_121/Docs/

@@ -1,0 +1,6 @@
+band,holder,downlink_mhz,total_mhz,license_structure,phones_today,rule_status,source
+800 MHz ESMR (817-824/862-869),Grain -> SpaceX,7,14,nationwide set already licensed,LTE 26 / 5G n26 on both iPhone 18 Pro models,FCC Grain order DA 26-653 allows satellite build-out; transfer under review WT 26-313,DA 26-653; Apple specs; RCR Wireless
+600 MHz (617-622/663-668 blocks),Comcast (leased to T-Mobile with an out for a better offer),5,10,59 PEA licenses (FCC ULS),LTE 71 / 5G n71 on both iPhone 18 Pro models,existing flexible-use rules,FCC ULS l_market 29 Nov 2026; Light Reading 18 Nov 2026; Apple specs
+Lower 900 MHz (902-928),NextNav,10,15,single nationwide configuration proposed,none,needs FCC rulemaking (petition pending),NextNav 10-Q Q3 2026
+900 MHz (896-901/935-940),Anterix,5,10,about 3000 county licenses; 5x5 rules await OMB,LTE 106 on iPhone 18 Pro only; no n106,5x5 order in force but application and build-out rules await OMB,FCC DA 26-1175; FCC ULS; Apple specs
+1675-1680 MHz,federal sharing (rulemaking),5,5,not yet licensed,none,FCC rulemaking WT 19-116,SpaceX letter 10 Aug 2026
